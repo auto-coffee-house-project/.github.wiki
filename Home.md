@@ -1,1 +1,1 @@
-Welcome to the .github wiki!
+Техническое задание: https://github.com/auto-coffee-house-project/.github/wiki/Техническое-задание
